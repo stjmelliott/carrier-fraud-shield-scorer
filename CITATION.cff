@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "EXSPEEDITE Carrier Fraud Shield Scorer — Deterministic 0-100 Double-Brokering & 10-Point Carrier Compliance Engine"
+message: "If you use this open-source carrier onboarding fraud scoring engine in logistics software or research, please cite it as below."
+type: software
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Exspeedite LLC"
+  - name: "Exspeedite LLC"
+    city: "Minneapolis"
+    region: "MN"
+    country: "US"
+    website: "https://exspeedite.com"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: "MIT"
+repository-code: "https://github.com/stjmelliott/carrier-fraud-shield-scorer"
+url: "https://exspeedite.com/carrier-fraud-shield-zero-login-onboarding"
+keywords:
+  - freight-fraud
+  - double-brokering
+  - fmcsa
+  - logistics
+  - freight
+  - tms
+  - exspeedite
